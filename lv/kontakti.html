@@ -1,36 +1,82 @@
 <!DOCTYPE html>
 <html lang="lv">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BelBor - Kontakti</title>
-<style>
-body { margin: 0; font-family: Arial, sans-serif; color: #222; line-height: 1.6; }
-header { background: #3b2a1a; color: #fff; padding: 16px; }
-header a { color: #fff; margin-right: 14px; text-decoration: none; }
-main { max-width: 800px; margin: 0 auto; padding: 16px; }
-h2 { color: #3b2a1a; }
-footer { background: #eee; padding: 16px; text-align: center; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BelBor — Kontakti un rekvizīti</title>
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+
 <header>
-<strong>?</strong><br>
-<a href="index.html">?</a>
-<a href="galerija.html">?</a>
-<a href="paruznemumu.html">?</a>
-<a href="kontakti.html">?</a>
-<br>
-<a href="../en/contacts.html">?</a>?<strong>?</strong>
+  <div class="container nav-bar">
+    <a class="brand" href="../index.html">BelBor</a>
+    <nav class="nav-links">
+      <a href="index.html#categories">Darbi</a>
+      <a href="index.html#steps">Process</a>
+      <a href="galerija.html">Galerija</a>
+      <a href="paruznemumu.html">Par mums</a>
+      <a href="kontakti.html">Kontakti</a>
+    </nav>
+    <div class="lang-switch">
+      <a href="../en/contacts.html" class="">EN</a>
+      <a href="kontakti.html" class="active">LV</a>
+    </div>
+  </div>
 </header>
-<main>
-<h2>?</h2>
-<p><strong>?</strong></p>
-<p>?</p>
-<p>?<a href="tel:+37129283746">?</a></p>
-<p>?<a href="mailto:info@belbor.lv">?</a></p>
-<p>?</p>
+
+<main class="container">
+  <section>
+    <h1>Kontakti un rekvizīti</h1>
+    <div class="grid-3" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+      <article class="card">
+        <h3>Kontakti</h3>
+        <p style="margin-bottom:10px;"><strong>SIA "BelBor"</strong></p>
+        <p style="margin-bottom:10px;"><strong>Kontaktpersona:</strong> Boriss Beļajevs</p>
+        <p style="margin-bottom:10px;"><strong>Adrese:</strong> Dauguļu iela 7, Ulbroka, Stopiņu nov., LV-2130</p>
+        <p style="margin-bottom:16px;"><strong>Mob. tel. / WhatsApp:</strong> <a href="tel:+37129283746">+371 29283746</a></p>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <a class="btn" href="https://wa.me/37129283746" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn" style="background:var(--graphite);" href="mailto:ppsergei@inbox.lv">E-mail</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Rekvizīti</h3>
+        <p style="margin-bottom:10px;"><strong>Reģ. nr.:</strong> 40003979030</p>
+        <p style="margin-bottom:10px;"><strong>PVN nr.:</strong> LV40003979030</p>
+        <p style="margin-bottom:10px;"><strong>Konta nr.:</strong> LV45HABA0551019258363</p>
+        <p><strong>SWIFT:</strong> HABALV22</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2>Atstāt pieteikumu</h2>
+    <form id="order-form" class="form-box" data-wa-phone="37129283746" data-mail="ppsergei@inbox.lv">
+      <div class="form-group">
+        <label for="name">Vārds</label>
+        <input id="name" name="name" type="text" placeholder="Jūsu vārds" required>
+      </div>
+      <div class="form-group">
+        <label for="phone">Tālrunis / WhatsApp</label>
+        <input id="phone" name="phone" type="tel" placeholder="+371 ..." required>
+      </div>
+      <div class="form-group">
+        <label for="details">Apraksts vai izmēri</label>
+        <textarea id="details" name="details" placeholder="Materiāls, platums x dziļums x augstums, piezīmes"></textarea>
+      </div>
+      <button class="btn" type="submit">Sūtīt WhatsApp</button>
+    </form>
+  </section>
 </main>
-<footer>?<br>?</footer>
+
+<footer>
+  <div class="container">
+    <p>SIA "BelBor" — Dauguļu iela 7, Ulbroka, LV-2130 | <a href="tel:+37129283746">+371 29283746</a></p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
 </body>
 </html>
